@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Academic Calculator - Student Grade & Attendance Tools</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+  <!-- Navigation Header -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-brand">
+        <i class="fas fa-graduation-cap"></i>
+        <span>VIT Academic Calculator</span>
+      </div>
+      
+      <!-- Desktop Navigation -->
+      <div class="nav-menu">
+        <a href="index.html" class="nav-link active" data-testid="link-home">Home</a>
+        <a href="gpa.html" class="nav-link" data-testid="link-gpa">GPA Calculator</a>
+        <a href="cgpa.html" class="nav-link" data-testid="link-cgpa">CGPA Calculator</a>
+        <a href="attendance.html" class="nav-link" data-testid="link-attendance">Attendance</a>
+      </div>
+
+      <div class="nav-controls">
+        <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme" data-testid="button-theme-toggle">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-label="Toggle menu" data-testid="button-mobile-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Menu -->
+    <div class="mobile-menu">
+      <a href="index.html" class="mobile-nav-link active" data-testid="mobile-link-home">
+        <i class="fas fa-home"></i>
+        <span>Home</span>
+      </a>
+      <a href="gpa.html" class="mobile-nav-link" data-testid="mobile-link-gpa">
+        <i class="fas fa-calculator"></i>
+        <span>GPA Calculator</span>
+      </a>
+      <a href="cgpa.html" class="mobile-nav-link" data-testid="mobile-link-cgpa">
+        <i class="fas fa-chart-line"></i>
+        <span>CGPA Calculator</span>
+      </a>
+      <a href="attendance.html" class="mobile-nav-link" data-testid="mobile-link-attendance">
+        <i class="fas fa-user-check"></i>
+        <span>Attendance</span>
+      </a>
+    </div>
+  </nav>
+
+  <main class="hero-section">
+    <div class="container">
+      <div class="hero-content">
+        <h1 class="hero-title">
+          Academic Calculator<br>
+          <span class="hero-accent">For Students</span>
+        </h1>
+        <p class="hero-description">
+          Calculate your GPA, CGPA, and track attendance with precision. Essential academic tools to help you monitor your academic performance and make informed decisions.
+        </p>
+        <div class="hero-buttons">
+          <button class="btn btn-primary" onclick="window.location.href='gpa.html'" data-testid="button-start-calculating">
+            <i class="fas fa-calculator"></i>
+            Start Calculating
+          </button>
+          <button class="btn btn-secondary" onclick="document.querySelector('.tools-section').scrollIntoView({behavior: 'smooth'})" data-testid="button-view-tools">
+            <i class="fas fa-tools"></i>
+            View All Tools
+          </button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Calculator tools section -->
+  <section class="tools-section">
+    <div class="container">
+      <h2 class="section-title">Academic Tools</h2>
+      <div class="tools-grid">
+        <a href="gpa.html" class="tool-card" data-testid="link-gpa-calculator">
+          <div class="tool-icon">
+            <i class="fas fa-calculator"></i>
+          </div>
+          <h3 class="tool-title">GPA Calculator</h3>
+          <p class="tool-description">Calculate your Grade Point Average with letter grades</p>
+        </a>
+        <a href="cgpa.html" class="tool-card" data-testid="link-cgpa-calculator">
+          <div class="tool-icon">
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <h3 class="tool-title">CGPA Calculator</h3>
+          <p class="tool-description">Track cumulative performance across semesters</p>
+        </a>
+        <a href="attendance.html" class="tool-card" data-testid="link-attendance-tracker">
+          <div class="tool-icon">
+            <i class="fas fa-user-check"></i>
+          </div>
+          <h3 class="tool-title">Attendance Tracker</h3>
+          <p class="tool-description">Monitor your class attendance strategically</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <i class="fas fa-graduation-cap"></i>
+          <span>Academic Calculator</span>
+        </div>
+        <p class="footer-text">© 2025 Academic Calculator. Essential tools for students.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

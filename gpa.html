@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GPA Calculator - Academic Calculator</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+  <!-- Navigation Header -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-brand">
+        <a href="index.html" class="back-link" data-testid="link-back-home">
+          <i class="fas fa-arrow-left"></i>
+        </a>
+        <i class="fas fa-graduation-cap"></i>
+        <span>VIT Academic Calculator</span>
+      </div>
+      
+      <!-- Desktop Navigation -->
+      <div class="nav-menu">
+        <a href="index.html" class="nav-link" data-testid="link-home">Home</a>
+        <a href="gpa.html" class="nav-link active" data-testid="link-gpa">GPA Calculator</a>
+        <a href="cgpa.html" class="nav-link" data-testid="link-cgpa">CGPA Calculator</a>
+        <a href="attendance.html" class="nav-link" data-testid="link-attendance">Attendance</a>
+      </div>
+
+      <div class="nav-controls">
+        <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme" data-testid="button-theme-toggle">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-label="Toggle menu" data-testid="button-mobile-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Menu -->
+    <div class="mobile-menu">
+      <a href="index.html" class="mobile-nav-link" data-testid="mobile-link-home">
+        <i class="fas fa-home"></i>
+        <span>Home</span>
+      </a>
+      <a href="#" class="mobile-nav-link active" data-testid="mobile-link-gpa">
+        <i class="fas fa-calculator"></i>
+        <span>GPA Calculator</span>
+      </a>
+      <a href="cgpa.html" class="mobile-nav-link" data-testid="mobile-link-cgpa">
+        <i class="fas fa-chart-line"></i>
+        <span>CGPA Calculator</span>
+      </a>
+      <a href="attendance.html" class="mobile-nav-link" data-testid="mobile-link-attendance">
+        <i class="fas fa-user-check"></i>
+        <span>Attendance</span>
+      </a>
+    </div>
+  </nav>
+
+  <main class="calculator-page">
+    <div class="container">
+      <div class="calculator-card">
+        <div class="calc-header">
+          <div class="calc-badge gpa-badge">Letter Grade System</div>
+          <h1 class="calc-title">GPA Calculator</h1>
+          <p class="calc-subtitle">Calculate your Grade Point Average with letter grades</p>
+        </div>
+
+        <div class="calc-form">
+          <form id="gpaForm">
+            <div class="subjects-area">
+              <div class="table-container">
+                <table class="calc-table">
+                  <thead>
+                    <tr>
+                      <th>Subject</th>
+                      <th>Grade</th>
+                      <th>Credits</th>
+                    </tr>
+                  </thead>
+                  <tbody id="gpaBody" data-testid="table-gpa-subjects"></tbody>
+                </table>
+              </div>
+              
+              <div class="form-actions">
+                <button type="button" class="btn btn-secondary" id="addSubjectBtn" data-testid="button-add-subject">
+                  <i class="fas fa-plus"></i>
+                  Add Subject
+                </button>
+                <button type="submit" class="btn btn-success" data-testid="button-calculate-gpa">
+                  <i class="fas fa-equals"></i>
+                  Calculate GPA
+                </button>
+              </div>
+
+              <div id="gpaResult" class="result-card">
+                <div class="result-header">
+                  <i class="fas fa-chart-bar"></i>
+                  <span>Your GPA</span>
+                </div>
+                <div class="result-value" id="gpaValue" data-testid="text-gpa-result">0.00</div>
+                <div class="result-hint" id="gpaHint" data-testid="text-gpa-hint">Select grades and credits for your subjects to calculate GPA.</div>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <i class="fas fa-graduation-cap"></i>
+          <span>Academic Calculator</span>
+        </div>
+        <p class="footer-text">© 2025 Academic Calculator. Essential tools for students.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
